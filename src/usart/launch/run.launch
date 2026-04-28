@@ -1,0 +1,6 @@
+<launch>
+    <!--ui-->
+    <node pkg = "usart" type="qt_node" name="ui" output="screen"/>
+    <!--串口-->
+    <node pkg = "usart" type="port_node" name="serial" respawn = "true" output="screen"/>
+</launch>
